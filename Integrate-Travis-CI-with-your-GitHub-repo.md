@@ -25,7 +25,7 @@ The whole *chicken and egg* problem is that they are the ones that decide on whe
 OK, now that all the frustration is out, let's do some actual CI-SCM integration.
 * First go to https://travis-ci.org/ and sign in with your GitHub account.
 * In the upper right corner click on your name (or choose `Accounts`) to open your Travis-ci profile.  
-You'll be presented with list of your GitHub projects (only the ones where you have administrative authority)  
+You'll be presented with the list of your GitHub projects (only the ones where you have administrative authority)  
 * Toggle the switch on one of your projects and then click on little wrench icon to open the project's `Service Hooks` page on GitHub.
 To get to the same place from your GitHub project, go to `Settings` > `Service Hooks`.  
 
@@ -36,3 +36,5 @@ You'll soon (depending on the availability of a Travis worker and the size of yo
 That's the file that will contain your Travis configuration for the repo. YML extension stands for [YAML](http://en.wikipedia.org/wiki/YAML) (YAML Ain't Markup Language), which is basically a specification for data exchange format, similar to JSON.  
 * According to the programming language of your project, fill in the Travis settings in your newly created `.travis.yml` file. Use [Travis getting started documentation](http://about.travis-ci.org/docs/user/getting-started/) to find default settings for your language.
 
+### I always get it the first time :)  
+![9th time the luck](http://i1329.photobucket.com/albums/w548/mbonaci/Travis-build-history_zpsb8c43b72.jpg)
