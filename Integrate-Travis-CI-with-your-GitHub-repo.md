@@ -1,7 +1,7 @@
 Relatively fast, definitely opinionated tutorial.  
 
 As you may have already heard, in "Travis CI", **CI** stands for **Continuous Integration**.  
-And Travis stands for Travis (!).  
+And Travis stands for Travis, the shitty music band (I obviously don't have a clue).  
 
 **Continuous Integration** is the umbrella for various techniques and practices that every self-respecting software project should employ.  
 The main goal is to eliminate the long and tedious integration process, the work that you normally have to do between version's final development stage and its deployment in production.
