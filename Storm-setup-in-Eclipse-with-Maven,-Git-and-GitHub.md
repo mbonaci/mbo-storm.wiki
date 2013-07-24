@@ -1,5 +1,4 @@
-# Setting up a new [Storm](http://storm-project.net/)-based project
-This short (ok, relatively short) tutorial will guide you through the process of setting up fresh Twitter Storm project in your Eclipse IDE. You'll be using Maven to automate dependencies, Git to manage versions and GitHub to publish your source. Although Storm is written primarily in Clojure we'll be using Java API. This should be applicable to your OS, whether you're on Linux, Mac or Windows.  
+This short (ok, relatively short) tutorial will guide you through the process of setting up fresh [Twitter Storm](http://storm-project.net/) project in your Eclipse IDE. You'll be using Maven to automate dependencies, Git to manage versions and GitHub to publish your source. Although Storm is written primarily in Clojure we'll be using Java API. This should be applicable to your OS, whether you're on Linux, Mac or Windows.  
 
 If you decide to follow this tutorial please send feedback on whether everything went smooth. Also, feel free to comment on any wrong practices I exhibited. I'd appreciate even more if you decide to send pull request with corrections.  
 
