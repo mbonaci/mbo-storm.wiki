@@ -8,7 +8,7 @@ The main goal is to eliminate the long and tedious integration process, the work
 So you routinely perform (or rather, CI performs for you) the same sequence of steps, thus making the whole process polished and reliable. 
 
 In a few lines, CI is:
-* Build automation - every commit/push to an scm repo automatically triggers a new build
+* Build automation - every commit/push to an scm repo automatically triggers a new build ([anything in the master branch is deployable](http://scottchacon.com/2011/08/31/github-flow.html))
 * Test automation - tests are evaluated as integral part of the build process (that's old news, right?)
 * SCM integration - primarily to facilitate build automation, but also to be able to report on issues, versions, milestones, ...
 * Project management integration - Basecamp, Campfire, Acunote and other PM tools (people, tasks, schedules, ...)
