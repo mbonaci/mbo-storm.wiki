@@ -15,10 +15,10 @@ In a few lines, CI is:
 * Project Dashboard - everything is out in the open (generally without any read access restrictions, making it available to all interested parties)
 
 ### A little angry note about CI adoption
-From my standpoint, CI's most important feature is reporting. The fact that you can see whether builds are passing, test are failing, who did what, when and how (web-based scm) are invaluable tools in every project's toolchain.  
-Although CIs are often (rightfully) attributed to open source projects, there's no reason why you shouldn't be able to use it with equal success in a closed, corporate environment.  
+From my standpoint, CI's most important feature is reporting. The fact that you can see whether builds are passing, test are failing, who did what, when and how (web-based scm) make CI an invaluable tool in every project's toolchain.  
+Although CIs are often (rightfully) attributed to open source projects, there's no reason why you shouldn't be able to use it, with equal success, in a closed, corporate environment.  
 Besides all the political bullshit, that is.  
-The one thing I learned in my early days is that, in traditional corporate environments, you can find software project managers that earned their position with years of manipulation, usurpation and other admirable practices. So, understandably, introduction of a CI is not in their best interest. They don't want transparency. Their whole job sometimes boils down to owning all the information and then strategically feeding specific (slightly adjusted) parts to different channels.  
+The one thing I learned in my early days is that, in traditional corporate environments, you can often encounter software project managers that earned their positions with years of manipulation, usurpation and other admirable practices. So, understandably, introduction of a CI is not in their best interest. They don't want transparency. Their whole job sometimes boils down to owning all the information and then strategically feeding specific (slightly adjusted) parts to different channels.  
 The whole *chicken and egg* problem is that they are the ones that decide on whether to use CI or not. So, if you ever hear stuff like "That would only slow us down", "This project is too small", "We are doing just fine without it" or "We don't have necessary experience", remember this and just smile (if you're cool-headed enough. I'm unfortunately not :)  
 
 ## Integrate your GitHub project with Travis-ci
