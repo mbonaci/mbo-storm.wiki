@@ -1,5 +1,7 @@
 That's how easy it is (even easier than `Travis-CI`):
-* go to [http://drone.io](http://drone.io) and open a new account (if you already don't have one)
+* go to [http://drone.io](http://drone.io) and open a new account (if you already don't have one)  
+Drone.io's beautiful home page:
+![Drone.io home page](http://i1329.photobucket.com/albums/w548/mbonaci/droneio-home-page_zps8ca03a00.jpg)
 * click on `New Project` and select the repository that hosts your project (besides GitHub, you can pull your project from `BitBucket` and `Google Code`)
 * choose your project by clicking `Select` button
 * select the build system for your project:
