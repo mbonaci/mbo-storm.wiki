@@ -14,9 +14,9 @@ mvn test
 ```
 
 * click `Save` and on the next screen, click `Build now` and watch the magic happen
-* that's it
+* that's it, the only thing I'm missing is to be able to auto-scroll the console output
 
-_**Scala specific note:**_  
+## _**Scala specific note:**_  
 If you project uses Scala version above 2.10. be prepared for failed build, since the current Scala version of Drone.io is 2.9.2.
 ![Failed Scala build](http://i1329.photobucket.com/albums/w548/mbonaci/scalautiltry-build-log_zps5da20985.jpg)
 So, if you're using new features, like `scala.util.Try` you'll have to wait a bit for Drone.io to update the Scala version:
