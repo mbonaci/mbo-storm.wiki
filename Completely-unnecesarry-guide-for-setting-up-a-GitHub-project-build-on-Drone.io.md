@@ -1,5 +1,5 @@
 That's how easy it is (even easier than `Travis-CI`):
-* go to (http://drone.io)(http://drone.io) and open a new account (if you already don't have one)
+* go to [http://drone.io](http://drone.io) and open a new account (if you already don't have one)
 * click on `New Project` and select the repository that hosts your project (besides GitHub, you can pull your project from `BitBucket` and `Google Code`)
 * choose your project by clicking `Select` button
 * select the build system for your project:
@@ -16,7 +16,8 @@ mvn test
 * click `Save` and on the next screen, click `Build now` and watch the magic happen
 * that's it
 
-Scala specific note:
+_**Scala specific note:**_  
 If you project uses Scala version above 2.10. be prepared for failed build, since the current Scala version of Drone.io is 2.9.2.
-So, if you're using new features, like `scala.util.Try` you'll have to wait a bit for Drone.io to increase the Scala version:
+![Failed Scala build](http://i1329.photobucket.com/albums/w548/mbonaci/scalautiltry-build-log_zps5da20985.jpg)
+So, if you're using new features, like `scala.util.Try` you'll have to wait a bit for Drone.io to update the Scala version:
 ![scala.util.Try](http://i1329.photobucket.com/albums/w548/mbonaci/scala-util-try_zps2570c0e4.jpg)
