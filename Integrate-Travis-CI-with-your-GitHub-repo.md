@@ -37,4 +37,4 @@ That's the file that will contain your Travis configuration for the repo. YML ex
 * According to the programming language of your project, fill in the Travis settings in your newly created `.travis.yml` file. Use [Travis getting started documentation](http://about.travis-ci.org/docs/user/getting-started/) to find default settings for your language.
 
 ### I always get it the first time :)  
-![9th time the luck](http://i1329.photobucket.com/albums/w548/mbonaci/Travis-build-history_zpsb8c43b72.jpg)
+![9th time the luck](http://i1329.photobucket.com/albums/w548/mbonaci/github%20travis%20ci%20post/Travis-build-history_zpsb8c43b72.jpg)
