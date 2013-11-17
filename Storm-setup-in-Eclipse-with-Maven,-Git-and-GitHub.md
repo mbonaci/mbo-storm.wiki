@@ -92,7 +92,7 @@ This is what the fans around the world have been waiting for. Five rounds for th
 Git is the undisputed scm champion, let's sort out that part of our setup.
 * Log in to your github account and create new `my-own-storm` repository. We'll add `README.md` later.  
 
-You can use `https` to communicate with GitHub, but I suggest you [set up SSH](https://help.github.com/articles/generating-ssh-keys) in your local git installation and add it to your GitHub profile.  
+You can use `https` to communicate with GitHub, but I suggest you [set up SSH](https://help.github.com/articles/generating-ssh-keys) on your machine and add the public key to your GitHub profile. That way, you won't have to enter credentials every time you communicate with GitHub.  
 
 * In your terminal, `cd` to `my-own-storm` dir and execute the following set of commands:
 
