@@ -13,7 +13,7 @@ Follow the steps bellow to start this bitch from the ground up:
 
 ### Prereqs
 I won't waste your time describing how to set up the basics. I'll assume you either already have these or that you'll be able to manage the basic setup yourself.
-* [Install latest JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+* [Install latest JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 * [Install latest Git](http://git-scm.com/downloads).
 * [Install latest Maven](http://maven.apache.org/download.html).
 * [Install latest Eclipse](http://www.eclipse.org/downloads).
