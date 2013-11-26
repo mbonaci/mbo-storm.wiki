@@ -1,3 +1,5 @@
+_Written on 2013-07-27_
+
 This short (ok, relatively short) tutorial will guide you through the process of setting up fresh [Twitter Storm](http://storm-project.net/) project in your Eclipse IDE. You'll be using Maven to automate dependencies, Git to manage versions and GitHub to publish your source. Although Storm is written primarily in Clojure we'll be using Java API. This should be applicable to your OS, whether you're on Linux, Mac or Windows.  
 
 If you decide to follow this tutorial please send feedback on whether everything went smooth. Also, feel free to comment on any wrong practices I exhibited. I'd appreciate even more if you decide to send pull request.  
@@ -28,6 +30,12 @@ To check whether maven and git are correctly set up, open terminal (`cmd` on win
 
 
 ### OK, let's kick some maven ass
+
+**EDIT (2013-11-26):**  
+Since this tutorial was written, a dedicated maven plugin for Storm was brought to my attention. Haven't had a chance to check it out yet, but nevertheless, it may well help you on your road to Storm greatness:
+https://github.com/webik/storm-maven-plugin
+**END EDIT**  
+ 
 Now we're ready to go: 
 * If you're already using git, you can step over this step. Otherwise, create a fresh folder that'll end up being the parent folder of our project's root folder. I'll call mine `repos`.
 * In terminal, `cd` to your new `repos` or *whatever-you-called-it* dir and type `mvn archetype:generate`. We use this command to tell maven to go and kick off our new project (create the weird pom.xml file that's known to sometimes smell like tomatoes).
