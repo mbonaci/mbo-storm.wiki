@@ -33,7 +33,7 @@ To check whether maven and git are correctly set up, open terminal (`cmd` on win
 
 **EDIT (2013-11-26):**  
 Since this tutorial was written, a dedicated maven plugin for Storm was brought to my attention. Haven't had a chance to check it out yet, but nevertheless, it may well help you on your road to Storm greatness:
-https://github.com/webik/storm-maven-plugin
+https://github.com/webik/storm-maven-plugin  
 **END EDIT**  
  
 Now we're ready to go: 
