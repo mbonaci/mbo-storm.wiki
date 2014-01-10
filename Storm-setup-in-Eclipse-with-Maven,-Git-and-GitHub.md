@@ -21,7 +21,7 @@ I won't waste your time describing how to set up the basics. I'll assume you eit
 * [Install latest Eclipse](http://www.eclipse.org/downloads).
 * Optionally [Install latest Eclipse EGit plugin](http://marketplace.eclipse.org/content/egit-git-team-provider).
 * Optionally [Install latest Eclipse "Maven Integration For Eclipse" plugin](http://marketplace.eclipse.org/content/maven-integration-eclipse).
-* [Create <del>latest</del> GitHub account](http://github.com).
+* Optionally [Create <del>latest</del> GitHub account](http://github.com).
 
 [Here](http://rogerdudler.github.io/git-guide/) is a nice, simple and good looking git guide, I quote: "no deep shit!".  
 Instead of using GitHub, you can create your own local git "remote" repository (sometimes referred to as "bare repo") like [this](http://treeleaf.be/blog/2011/03/creating-a-new-git-repository-on-a-local-file-system/).  
