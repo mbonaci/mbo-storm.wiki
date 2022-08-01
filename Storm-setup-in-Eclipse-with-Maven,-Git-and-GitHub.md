@@ -11,7 +11,6 @@ I was really never much of a maven worshiper, if I may say so. I use it because 
 Not to mention Node.js's `npm`. Elegant, minimal, beautiful!
 
 ## Relatively quick start
-Follow the steps bellow to start this bitch from the ground up:
 
 ### Prereqs
 I won't waste your time describing how to set up the basics. I'll assume you either already have these or that you'll be able to manage the basic setup yourself.
